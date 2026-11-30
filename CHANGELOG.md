@@ -19,6 +19,10 @@ no suffix when releases and the staging branch is pulled into the release branch
 - Updated `numpy` version in `pyproject.toml` to >= 2.1, which is essential for python upgrades
 - Removed upper limit for a bunch of dependencies as they are not impacting the package usage
 
+## [2026.11.30.1a]
+### Added
+- `execution_timer.py` under `dynode.utils` which is a seperate log decorator for logging purely function exectuion time.
+
 ## [2026.01.28.1a] - adding risk group in DynODE examples
 ### Added
 - `sir_age_risk_stratified.py` under `dynode.examples` to allow risk stratification on the base of age stratification.
