@@ -9,6 +9,10 @@ on a given day. The `micro` version is suffixed with an `a` in the case of mergi
 `development` branches, a `b` when starting the release process in the staging branch, and
 no suffix when releases and the staging branch is pulled into the release branch.
 
+## [2026.11.30.1a]
+### Added
+- `execution_timer.py` under `dynode.utils` which is a seperate log decorator for logging purely function exectuion time.
+
 ## [2026.01.28.1a] - adding risk group in DynODE examples
 ### Added
 - `sir_age_risk_stratified.py` under `dynode.examples` to allow risk stratification on the base of age stratification.
